@@ -1,0 +1,11 @@
+[project]
+name = "phoenixrootsqli"
+version = "1.0.0"
+dependencies = ["typer"]
+
+[project.scripts]
+phoenixrootsqli = "phoenixrootsqli.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["phoenixrootsqli*"]

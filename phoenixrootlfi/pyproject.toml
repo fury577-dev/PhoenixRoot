@@ -1,0 +1,9 @@
+[project]
+name = "phoenixrootlfi"
+version = "1.0.0"
+description = "PhoenixRoot LFI Scanner Module"
+authors = [{name="fury577"}]
+dependencies = ["requests"]
+
+[project.scripts]
+phoenixrootlfi = "phoenixrootlfi.cli:main"

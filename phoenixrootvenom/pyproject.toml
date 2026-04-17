@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phoenixrootvenom"
+version = "1.0.0"
+description = "💉 PhoenixRoot Venom Payload Generator (MSFvenom-style tool)"
+authors = [{ name = "fury577" }]
+license = { file = "LICENSE" }
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "rich>=13.0.0"
+]
+
+[project.scripts]
+phoenixrootvenom = "phoenixrootvenom.__main__:main"
