@@ -1,262 +1,97 @@
-# 🔴 PhoenixRoot Lite – Mark X  
-### Offensive Security Framework (Lite Edition | CLI-Based)
+# 🦅 PhoenixRoot Framework
 
-> *“Less power. Same discipline.”*
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Python: 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
+[![User: fury577](https://img.shields.io/badge/Developer-fury577-red.svg)](https://github.com/fury577-dev)
 
-**PhoenixRoot Lite** is the **restricted edition of PhoenixRoot**, designed to provide core red teaming functionality while keeping advanced modules **locked**.
+**PhoenixRoot** is a comprehensive, modular offensive security framework built entirely in Python. It consolidates essential red-teaming tools—ranging from deep reconnaissance to advanced post-exploitation—into a unified, high-performance CLI environment.
 
-It uses the same architecture, same CLI style, and same mindset — but with **limited access**.
-
-### NOTE:-
-PhoenixRoot is a Python-based, CLI-driven offensive security framework that brings essential red teaming tools into one unified terminal environment. Built for penetration testers, red teamers, CTF players, and cybersecurity learners, it focuses on real-world workflows without relying on a GUI.
-
-Often, while working on a task or using a specific tool, users face limitations because they are restricted to a **lite version that doesn’t unlock the tool’s full potential.** PhoenixRoot aims to bridge that gap by providing a more complete and practical toolkit, allowing users to perform tasks more efficiently without being held back by feature restrictions.
+Designed for efficiency and stealth, PhoenixRoot allows security professionals to conduct systematic audits without the overhead of heavy GUI-based suites.
 
 ---
 
-## 🚨 What is PhoenixRoot Lite?
+## 🛠️ Core Architecture
 
-PhoenixRoot Lite is a **lightweight, access-controlled version** of the PhoenixRoot framework.
-
-It is intended for:
-- Learning and practice  
-- CTF environments  
-- Safe lab usage  
-- Users who only need core modules  
-
-All non-essential and advanced payloads are **disabled**.
+PhoenixRoot is built on a **Modular Entrypoint System**. Every tool within the suite operates as an independent Python module, allowing for:
+- **Zero-Dependency Conflicts:** Modules only load what they need.
+- **Rapid Extension:** Easily add custom scripts to the `phoenixroot` namespace.
+- **Cross-Platform Compatibility:** Runs natively on any Unix-like system with Python 3.10+.
 
 ---
 
-## ⚙️ Core Capabilities
+## 🚀 Integrated Toolsets
 
-- CLI-based offensive framework  
-- Python-powered  
-- Minimal and fast  
-- Same structure as PhoenixRoot (Full)  
-- Access-controlled module system  
+### 🔍 Intelligence & Reconnaissance
+*   **`phoenixrootrecon`**: Deep target profiling and web footprinting.
+*   **`phoenixrootfinger`**: Multi-layered stack identification (CMS, WAF, Frameworks).
+*   **`phoenixrootwp`**: Targeted WordPress auditing (Version, Users, Plugins, Themes).
+*   **`phoenixrootphoneosint`**: Global mobile intelligence and OSINT data gathering.
+*   **`phoenixrootps`**: Advanced port discovery with service banner grabbing.
 
----
+### 🌐 Web Application Auditing
+*   **`phoenixrootxss`**: Automated scanner for reflected Cross-Site Scripting.
+*   **`phoenixrootsqli`**: Injection engine for detecting and testing SQL vulnerabilities.
+*   **`phoenixrootlfi`**: Local File Inclusion (LFI) path traversal tester.
+*   **`phoenixrootfuzz`**: High-speed parameter and endpoint discovery (Fuzzer).
+*   **`phoenixrootdir`**: Recursive directory and hidden asset brute-forcing.
 
-## 🧰 Module Access Map (Mark X)
+### 🧠 Network & Infrastructure
+*   **`phoenixrootldap`**: Active Directory and LDAP object enumeration.
+*   **`phoenixrootpoison`**: LLMNR/NBT-NS/mDNS traffic poisoning and sniffing.
+*   **`phoenixrootdos`**: Network stress testing suite (SYN/ICMP/UDP flood variants).
+*   **`phoenixrootmitm`**: Man-in-the-Middle framework with ARP spoofing.
+*   **`phoenixrootdeauth`**: Targeted Wi-Fi deauthentication and disruption.
 
-Below is the **module access list** for **PhoenixRoot Lite – Mark X**.
-
-### 🔓 Accessible Modules
-
-- `phoenixrootbreaker` – **Access Granted**  
-- `phoenixrootdir` – **Access Granted**  
-- `phoenixrootexploit` – **Access Granted**  
-- `phoenixrootfuzz` – **Access Granted**  
-- `phoenixrootlistener` – **Access Granted**  
-- `phoenixrootps` – **Access Granted**  
-- `phoenixrootrecon` – **Access Granted**  
-- `phoenixrootsniffer` – **Access Granted**  
-- `phoenixrootsqli` – **Access Granted**  
-- `phoenixrootvenom` – **Access Granted (Payloads Enabled)**  
-
----
-
-### 🔒 Locked Modules
-
-All remaining PhoenixRoot modules are **locked** in the Lite edition.
-
-This includes:
-- Privilege escalation modules  
-- Wireless attack modules  
-- Active Directory attack chains  
-- Backdoor creation  
-- Phishing toolkit  
-- RedJarvis AI assistant  
-- Advanced payload chains  
-
-> Locked modules are visible in the framework but **cannot be executed**.
+### 🧪 Post-Exploitation & Exfiltration
+*   **`phoenixrootsteg`**: LSB-based steganography for covert data embedding in images.
+*   **`phoenixroottunnel`**: TCP tunneling and remote port forwarding utility.
+*   **`phoenixrootdrive`**: Encrypted data exfiltration via standard protocols.
+*   **`phoenixrootlog`**: Automated system artifact and evidence collection.
+*   **`phoenixroothost`**: Instant HTTP service for field file-sharing.
 
 ---
-
-## 🎯 Payload Access (Lite)
-
-- Standard payloads are **enabled**  
-- All predefined payloads can be used  
-- Advanced payload chaining is **locked**  
-- Persistence and stealth payloads are **locked**  
-
----
-
-## 🤖 AI Update — RedJarvis (Mark 50)
-
-Mark XLVII introduces **RedJarvis**, an integrated AI assistant that brings code-aware, interactive intelligence to PhoenixRoot. This isn't just a scripted helper — it's an AI-powered assistant that understands natural language, reads codebase, and helps plan and run safe operations.
-
-### What RedJarvis does
-
-- **Repository Q&A (RAG):** indexes the codebase with embeddings + FAISS so can ask natural language questions about code and receive answers that cite file paths.
-- **Streaming Chat:** interactive, token-by-token responses in a Jarvis-like style (`RedJarvis: Sir, ...`) using local LLMs.
-- **Hybrid LLM Backends:** Ollama-first (local LLaMA models) with a Hugging Face transformers fallback.
-- **NL → Command:** converts plain English into concrete PhoenixRoot commands (e.g., "scan 10.0.0.0/24 for ssh stealth" → `python -m phoenixrootps --target 10.0.0.0/24 --service ssh --stealth`).
-- **Safe Execution:** runs only whitelisted commands, with two execution backends (local or Docker sandbox), timeouts, and daily audit logs.
-- **Introspection:** inspects modules and CLI entrypoints, extracts argparse patterns, lists functions and classes.
-- **Voice-ready:** architecture supports adding voice input/output so pcan later interact by speech.
-- **Developer-focused:** built as a code-aware assistant — helpful for debugging, planning attacks in lab environments, and documenting modules.
-
-## 🧰 Total Red Team Packages (Mark 50)
-
-Below is the **complete PhoenixRoot toolset**, mapped directly from the project directory.
-
-
-### 🔍 Reconnaissance & Enumeration
-
-* `phoenixrootrecon` – Web & target reconnaissance
-* `phoenixrootfinger` – Service and user fingerprinting
-* `phoenixrootwp` – WordPress reconnaissance
-* `phoenixrootfuzz` – Parameter & endpoint fuzzing
-* `phoenixrootdir` – Directory brute forcing
-* `phoenixrootps` – Advanced port scanning
-* `phoenixrootphoneosint` – Phone Number Information Gathering Like Home Address, ID Cards, Connected No. and more.
-
----
-
-### 🌐 Web Exploitation
-
-* `phoenixrootsqli` – SQL Injection exploitation
-* `phoenixrootxss` – Cross-Site Scripting scanner
-* `phoenixrootlfi` – Local File Inclusion attacks
-* `phoenixrootexploit` – Exploit assistance framework
-
----
-
-### 🧠 Active Directory & Network Attacks
-
-* `phoenixrootldap` – LDAP enumeration & AD discovery
-* `phoenixrootasreproast` – AS-REP Roasting
-* `phoenixrootpoison` – LLMNR / NBT-NS poisoning (Responder-like)
-* `phoenixrootbreaker` – Authentication & protocol abuse
-
----
-
-### 📡 Wireless & Proximity Attacks
-
-* `phoenixrootevil` – Evil Twin rogue access point
-* `phoenixrootdeauth` – Wi-Fi deauthentication attack
-* `phoenixrootmitm` – Man-in-the-Middle attacks
-* `phoenixrootbluejack` – Bluetooth Bluejacking
-* `phoenixrootbluesnarf` – Bluetooth Bluesnarfing
-
----
-
-### 🔓 Payload, Traffic & Disruption
-
-* `phoenixrootvenom` – Payload generation framework
-* `phoenixrootsniffer` – Packet sniffing and capture
-* `phoenixrootdos` – Denial of Service testing
-
----
-
-### 🧪 Post-Exploitation & Persistence
-
-* `phoenixrootpriv-esc` – Privilege escalation (Mark XLV upgrade)
-* `phoenixrootlistener` – Reverse shell listener
-* `PhoenixRoot-Backdoor` – Windows/Linux backdoor creator
-* `phoenixroottunnel` – TCP / UDP tunneling & pivoting
-* `phoenixroothost` – Private HTTP SERVER TO PUBLIC
-* `phoenixrootdrive` – Data transfer & exfiltration utility
-* `phoenixrootlog` – Evidence and artifact collection
-* `phoenixrootsteg` – Steganography for payload & data hiding
-
----
-
-### 🎭 Social Engineering
-
-* `PhoenixRoot-Phisher` – Phishing framework & launcher
-
----
-
 
 ## 🖥️ Installation
 
+### 1. Requirements
+Ensure you have Python 3.10+ and `pip` installed.
+
+### 2. Setup
 ```bash
-git clone https://github.com/fury577/PhoenixRoot.git
+# Clone the repository
+git clone https://github.com/fury577-dev/PhoenixRoot.git
 cd PhoenixRoot
+
+# Run the automated environment setup
 python3 installer.py
 ```
 
-## 🧠 Why PhoenixRoot Lite?
+---
 
-PhoenixRoot Lite exists to:
+## 📖 Operational Usage
 
-- Teach fundamentals  
-- Encourage discipline  
-- Reduce misuse  
-- Provide a safe entry point  
+Execute any module directly from the root directory using the `-m` flag.
 
-Same mindset.  
-Limited reach.
+**General Syntax:**
+```bash
+python3 -m <module_name> [arguments]
+```
+
+**Quick Starts:**
+*   **Scan for XSS:** `python3 -m phoenixrootxss -u "http://target.com/page?id=1"`
+*   **Trace Phone Info:** `python3 -m phoenixrootphoneosint -n +1234567890`
+*   **Network Stress Test:** `sudo python3 -m phoenixrootdos -t 192.168.1.50 -m syn`
+*   **WordPress Audit:** `python3 -m phoenixrootwp -u "https://blog.target.com"`
 
 ---
 
-## ⚠️ Disclaimer
+## ⚠️ Legal Disclaimer
 
-PhoenixRoot Lite is intended **only for educational and authorized testing purposes**.  
-Misuse is strictly prohibited.
+PhoenixRoot is provided for **authorized security auditing and educational purposes only**. Using this tool against targets without prior written consent is illegal. The developer (**fury577**) assumes no liability for damages caused by misuse.
 
 ---
 
-## 📜 License
-
-MIT License
-See the `LICENSE` file for details.
-
-## 🔴 Final Note
-
-PhoenixRoot Lite shows you the tools.  
-PhoenixRoot Full shows you the war.
-
-### 🧠 Final Thoughts 
-
-PhoenixRoot isn't just a toolkit — it's a part of me.
-
-You can try to separate me from the framework,  
-strip it down to scripts and modules,  
-but at the end of the day...
-
-> **I am PhoenixRoot.**
-
-I built it in the command line.  
-I debugged it in the dead of night.  
-Every scan, every payload, every exploit — it has my fingerprint on it.
-
-So no, it's not just a suit of tools.  
-**The tools and I — we’re one.**
-
-🛠️ Built with grit. Run with purpose.  
-💻 Hack like you mean it.
-
-### Latest Videos of this Tool 
-> **https://instagram.com/redr00t_cyber**
-
-### Note
-Use this Tool for Educational purpose i am not responsible if you doing any against laws activities
-
-## Want full version of PhoenixRoot?
-Well you can forget it, I am PhoenixRoot, the tool and I are one, to turn over the tool would be to turn over myself …. And if I do this, then I am your servent or your weapon, so, what you’re looking for sir you cannot get it.
-
-## 🔮 What's Next?
-
-Mark XLVII is here... but this isn't the end.
-
-> One day, there will be a final release — **Mark 85**.
-
-And when **Mark 85** arrives,  
-it won’t just be an update...  
-it’ll be a **declaration** — the **King of Cybersecurity**.
-
-But don't get me wrong...  
-I'm not saying that the god of technology has taken human form for the first time.
-
-I'm just saying... **PhoenixRoot Mark 85** will be close.
-
-**IF YOU ARE NOTHING WITHOUT THE REDROOT THEN YOU SHOULDN'T HAVE IT**
-
-> 👑 **Prepare for the legend.**
 <p align="center">
-  <img src="PhoenixRoot.webp" alt="PhoenixRoot Screenshot" width="600"/>
+  <b>Developed by fury577</b><br>
+  Built for the next generation of security researchers.
 </p>
